@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# State file
+seen_events.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
