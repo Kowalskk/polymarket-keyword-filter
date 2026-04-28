@@ -1,8 +1,10 @@
 # Environment variables
 .env
 
-# State file
+# State files
 seen_events.json
+keywords.json
+match_history.json
 
 # Python
 __pycache__/

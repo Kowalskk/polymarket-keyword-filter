@@ -2,6 +2,12 @@
 
 Bot que monitoriza en tiempo real los nuevos mercados de Polymarket en la categoría **Crypto** que contienen keywords como "public sale", "commitments" o "committed", y envía notificaciones instantáneas a Telegram con la imagen del mercado y un enlace directo.
 
+**Menú interactivo en Telegram**: cualquier mensaje al bot abre un menú con botones para:
+- 📋 **Keywords** — añadir / quitar palabras clave en caliente (sin reiniciar)
+- 📊 **Status** — uptime, último poll, contadores
+- 🕒 **Últimos matches** — los 10 mercados más recientes con enlace directo
+- ❓ **Ayuda**
+
 ---
 
 ## ⚡ Quick Start
@@ -180,7 +186,9 @@ Polymaket Public Sales Tracker/
 ├── .env.example        # Template de configuración
 ├── .env                # Tu configuración (no subir a git)
 ├── requirements.txt    # Dependencias Python
-├── seen_events.json    # Estado (auto-generado, no editar)
+├── seen_events.json    # IDs notificados (auto-generado)
+├── keywords.json       # Keywords editables desde Telegram (auto-generado)
+├── match_history.json  # Histórico de últimos matches (auto-generado)
 ├── keyword.txt         # Referencia de ejemplo
 └── README.md           # Esta documentación
 ```
